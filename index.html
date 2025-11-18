@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Buahify - Edukasi Buah</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    /* custom green to match reference */
+    :root { --brand-green: #2fb24a; }
+    .hero-bg { background-image: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=60'); background-size: cover; background-position: center; }
+  </style>
+</head>
+<body class="bg-emerald-50 text-slate-800">
+  <!-- NAVBAR -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center gap-4">
+          <a href="#" class="flex items-center gap-3">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="6" width="8" height="12" rx="2" fill="var(--brand-green)"/><rect x="10" y="4" width="12" height="14" rx="2" fill="#16a34a"/></svg>
+            <span class="font-extrabold text-lg">Buahify</span>
+          </a>
+          <nav class="hidden md:flex gap-6 ml-6 text-sm font-medium text-slate-700">
+            <a href="#beranda" class="hover:text-green-700">BERANDA</a>
+            <a href="#tentang" class="hover:text-green-700">TENTANG</a>
+            <a href="#pelajaran" class="hover:text-green-700">PELAJARAN</a>
+            <a href="#galeri" class="hover:text-green-700">GALERI</a>
+            <a href="#video" class="hover:text-green-700">VIDEO</a>
+          </nav>
+        </div>
+        <div class="flex items-center gap-4">
+          <button id="mobileBtn" class="md:hidden p-2 rounded-md hover:bg-slate-100">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden px-6 pb-6 hidden">
+      <nav class="flex flex-col gap-3">
+        <a href="#beranda" class="block py-2">BERANDA</a>
+        <a href="#tentang" class="block py-2">TENTANG</a>
+        <a href="#pelajaran" class="block py-2">PELAJARAN</a>
+        <a href="#galeri" class="block py-2">GALERI</a>
+        <a href="#video" class="block py-2">VIDEO</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="beranda" class="hero-bg relative h-[560px] flex items-center">
+    <div class="absolute inset-0 bg-green-600/85" style="mix-blend-mode: multiply;"></div>
+    <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight">Belajar Buah: Kenali, Cicipi & Sehatkan Tubuh</h1>
+      <p class="mt-6 text-white/90 max-w-3xl mx-auto">Platform edukasi interaktif tentang berbagai jenis buah — manfaat, cara menanam, kandungan gizi, dan resep sederhana untuk anak sekolah.</p>
+      <div class="mt-8 flex justify-center">
+        <a href="#pelajaran" class="inline-flex items-center gap-3 bg-white text-green-700 rounded-full px-6 py-3 font-semibold shadow-lg hover:shadow-xl">Mulai Belajar →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="bg-white -mt-12 relative z-20">
+    <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-4 gap-6">
+      <div class="flex items-start gap-4">
+        <div class="p-3 rounded-lg ring-1 ring-green-100">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v4a1 1 0 001 1h3l3 3v-7h6a1 1 0 001-1V7a4 4 0 00-4-4H7a4 4 0 00-4 4z" /></svg>
+        </div>
+        <div>
+          <h4 class="font-semibold">Materi Interaktif</h4>
+          <p class="text-sm text-slate-600">Video, kuis, dan latihan tentang buah-buahan.</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <div class="p-3 rounded-lg ring-1 ring-green-100">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M3 12h18M3 17h18" /></svg>
+        </div>
+        <div>
+          <h4 class="font-semibold">Dokumentasi Lengkap</h4>
+          <p class="text-sm text-slate-600">Fakta ilmiah dan ringkasan kandungan gizi.</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <div class="p-3 rounded-lg ring-1 ring-green-100">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 1.567-3 3.5S10.343 15 12 15s3-1.567 3-3.5S13.657 8 12 8z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v2m0 14v2M3 12h2m14 0h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M17.4 6.6l1.4-1.4M5.2 18.8l1.4-1.4" /></svg>
+        </div>
+        <div>
+          <h4 class="font-semibold">E-Learning</h4>
+          <p class="text-sm text-slate-600">Kelas online dan diskusi untuk siswa dan guru.</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <div class="p-3 rounded-lg ring-1 ring-green-100">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c2.21 0 4-1.79 4-4S14.21 3 12 3 8 4.79 8 7s1.79 4 4 4z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 21v-2a4 4 0 014-4h4a4 4 0 014 4v2" /></svg>
+        </div>
+        <div>
+          <h4 class="font-semibold">Open & Gratis</h4>
+          <p class="text-sm text-slate-600">Konten gratis untuk sekolah dan komunitas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- TENTANG -->
+<section id="tentang" class="max-w-7xl mx-auto px-6 py-16">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h2 class="text-2xl font-extrabold">Nama Kelompok</h2>
+      <p class="mt-4 text-slate-600">Berikut adalah anggota kelompok kami yang bekerja sama dalam pembuatan website edukasi buah.</p>
+      <ul class="mt-6 space-y-3 text-slate-700">
+        <li>• Linda Sari Dewi</li>
+        <li>• Lilis Kurnia</li>
+        <li>• Sumiati</li>
+      </ul>
+    </div>
+    <div class="rounded-xl overflow-hidden shadow-lg">
+    </div>
+  </div>
+</section>
+
+  <!-- PELAJARAN (cards) -->
+  <section id="pelajaran" class="bg-white py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-xl font-bold">Pelajaran Populer</h3>
+      <p class="mt-2 text-slate-600">Pilih topik untuk mempelajari lebih dalam tentang buah favoritmu.</p>
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <article class="rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+          <img src="apel.jpeg" alt="apel" class="w-full h-40 object-cover">
+
+          <div class="p-5">
+            <h4 class="font-semibold">Apel: Si Renyah</h4>
+            <p class="mt-2 text-sm text-slate-600">Kandungan serat tinggi, cocok untuk camilan sehat. Pelajari cara memilih apel yang matang dan resep selai sederhana.</p>
+            <a href="#" class="mt-4 inline-block text-green-600 font-semibold">Pelajari →</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+           <img src="pisang.jpeg" alt="pisang" class="w-full h-40 object-cover">
+
+          <div class="p-5">
+            <h4 class="font-semibold">Pisang: Energi Alami</h4>
+            <p class="mt-2 text-sm text-slate-600">Sumber potasium yang bagus untuk olahraga. Isi modul: tumbuhan pisang, kegunaan, dan resep smoothies.</p>
+            <a href="#" class="mt-4 inline-block text-green-600 font-semibold">Pelajari →</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+          <img src="jeruk.jpeg" alt="jeruk" class="w-full h-40 object-cover">
+
+          <div class="p-5">
+            <h4 class="font-semibold">Jeruk: Vitamin C</h4>
+            <p class="mt-2 text-sm text-slate-600">Manfaat untuk imun tubuh dan cara menanam jeruk di pot untuk pemula.</p>
+            <a href="#" class="mt-4 inline-block text-green-600 font-semibold">Pelajari →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KUIS BUAH DENGAN SUARA -->
+<section id="kuis" class="bg-emerald-50 py-16">
+  <div class="max-w-4xl mx-auto px-6">
+    <h3 class="text-xl font-bold">Kuis Buah</h3>
+    <p class="mt-2 text-slate-600">Jawab pertanyaan berikut untuk menguji pengetahuanmu.</p>
+
+    <!-- Suara -->
+    <audio id="soundBenar" src="benar.mp3"></audio>
+    <audio id="soundSalah" src="salah.mp3"></audio>
+
+    <form id="quizForm" class="mt-6 space-y-6 bg-white p-6 rounded-xl shadow">
+
+      <!-- Soal 1 -->
+      <div>
+        <p class="font-semibold">1. Buah apa yang dikenal sebagai sumber Vitamin C?</p>
+        <label class="block mt-2"><input type="radio" name="q1" value="apel"> Apel</label>
+        <label class="block"><input type="radio" name="q1" value="jeruk"> Jeruk</label>
+        <label class="block"><input type="radio" name="q1" value="pisang"> Pisang</label>
+      </div>
+
+      <!-- Soal 2 -->
+      <div>
+        <p class="font-semibold">2. Buah mana yang tinggi potasium?</p>
+        <label class="block mt-2"><input type="radio" name="q2" value="pisang"> Pisang</label>
+        <label class="block"><input type="radio" name="q2" value="semangka"> Semangka</label>
+        <label class="block"><input type="radio" name="q2" value="anggur"> Anggur</label>
+      </div>
+
+      <!-- Soal 3 -->
+      <div>
+        <p class="font-semibold">3. Apel termasuk jenis buah yang…</p>
+        <label class="block mt-2"><input type="radio" name="q3" value="renyah"> Renyah & tinggi serat</label>
+        <label class="block"><input type="radio" name="q3" value="sangat_asam"> Sangat asam</label>
+        <label class="block"><input type="radio" name="q3" value="lembek"> Lembek & banyak air</label>
+      </div>
+
+      <button type="button" onclick="cekKuis()" class="mt-4 inline-block px-4 py-2 rounded-md bg-green-600 text-white font-semibold">Cek Jawaban</button>
+
+      <div id="hasilKuis" class="mt-4 font-bold text-lg"></div>
+    </form>
+  </div>
+</section>
+
+<script>
+  function cekKuis() {
+    let score = 0;
+
+    const soundBenar = document.getElementById("soundBenar");
+    const soundSalah = document.getElementById("soundSalah");
+
+    const kunci = {
+      q1: "jeruk",
+      q2: "pisang",
+      q3: "renyah"
+    };
+
+    const form = document.forms["quizForm"];
+
+    for (let nomor in kunci) {
+      const jawaban = form[nomor].value;
+      if (jawaban === kunci[nomor]) score++;
+    }
+
+    const hasil = document.getElementById("hasilKuis");
+    hasil.textContent = `Nilaimu: ${score} / 3`;
+
+    if (score === 3) {
+      hasil.style.color = "green";
+      soundBenar.play();
+    } else {
+      hasil.style.color = "red";
+      soundSalah.play();
+    }
+  }
+</script>
+
+
+  <!-- GALERI -->
+  <section id="galeri" class="max-w-7xl mx-auto px-6 py-16">
+    <h3 class="text-xl font-bold">Galeri Buah</h3>
+    <p class="text-slate-600 mt-2">Kumpulan foto buah dari berbagai daerah.</p>
+    <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+     <img src="buah.jpeg" alt="buah" class="w-32 h-32 object-cover">
+      <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=600&q=60" class="w-full h-28 object-cover rounded-md shadow-sm">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=60" class="w-full h-28 object-cover rounded-md shadow-sm">
+      <img src="galeri.jpeg" alt="apel" class="w-32 h-32 object-cover">
+
+    </div>
+  </section>
+
+
+  <!-- VIDEO EDUKASI BUAH -->
+<section id="video" class="bg-white py-16">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-xl font-bold">Video Edukasi Buah</h3>
+    <p class="mt-2 text-slate-600">Tonton video pembelajaran mengenai buah-buahan.</p>
+
+    <div class="mt-6 rounded-xl overflow-hidden shadow-lg">
+      <video controls class="w-full h-80 object-cover rounded-lg">
+        <source src="edukasi buah.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-800 text-slate-200 py-8">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-3">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="6" width="8" height="12" rx="2" fill="#65a30d"/><rect x="10" y="4" width="12" height="14" rx="2" fill="#4d7c0f"/></svg>
+        <div>
+          <div class="font-bold">Buahify</div>
+          <div class="text-sm text-slate-300">Edukasi buah untuk semua usia</div>
+        </div>
+      </div>
+      <div class="text-sm">© 2025 Buahify. Semua hak dilindungi.</div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileBtn = document.getElementById('mobileBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileBtn?.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
